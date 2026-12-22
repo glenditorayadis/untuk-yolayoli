@@ -1,5 +1,11 @@
 <!DOCTYPE html>
 <html lang="id">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#172B25">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="For Yol">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A Little Archive of Gratitude | Yol Natalia Simanungkalit</title>
@@ -375,5 +381,13 @@ if(VIDEO_DRIVE_ID.trim()){document.getElementById('videoFrame').innerHTML=`<ifra
 renderQuiz();
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .catch(error => console.log('PWA:', error));
+  });
+}
 </script>
 </body></html>
