@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Archive of Gratitude | Yol Natalia Simanungkalit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101a18;--panel:rgba(255,255,255,.075);--line:rgba(231,213,174,.22);--ink:#f7f1e6;--muted:#c6c4b8;--gold:#e7c98c;--rose:#d99b91;--green:#a8bba5;--shadow:0 24px 70px #0007}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 5%,#345047 0,transparent 34%),radial-gradient(ellipse at 90% 80%,#493b35 0,transparent 32%),linear-gradient(145deg,#101a18,#17231f 55%,#211e1b);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E");z-index:0}
+*{scrollbar-width:thin;scrollbar-color:#9b8660 transparent}.wrap{width:min(900px,92%);margin:auto;position:relative;z-index:1}.topline{display:flex;justify-content:space-between;align-items:center;padding:25px 0;color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase}.topline span:last-child{color:var(--gold)}
+.hero{text-align:center;padding:64px 18px 34px}.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:11px}.hero h1,.section-title{font-family:'Playfair Display',serif;font-weight:500}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.08;margin:20px auto 12px;max-width:780px}.hero h1 em{color:var(--gold);font-weight:500}.hero .sub{color:var(--muted);font-size:15px;line-height:1.9;max-width:620px;margin:18px auto}.date-pill{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:9px 17px;color:var(--gold);font-size:12px;letter-spacing:1px;margin-top:12px}
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 55px}.photo-card{position:relative;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel);min-height:250px;box-shadow:var(--shadow)}.photo-card img{width:100%;height:340px;display:block;object-fit:cover}.photo-card figcaption{padding:14px 17px;color:var(--muted);font-size:12px;line-height:1.7}.photo-card .tag{position:absolute;top:14px;left:14px;background:#111b18c9;color:var(--gold);padding:7px 11px;border-radius:99px;font-size:10px;letter-spacing:1.5px;text-transform:uppercase}.photo-fallback{height:340px;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;color:var(--muted);line-height:1.8;background:linear-gradient(145deg,#34473e,#272b27)}
+.intro,.wish,.video-section,.verses{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);border-radius:24px;padding:clamp(22px,4vw,38px);margin:22px 0;box-shadow:var(--shadow)}.section-kicker{font-size:10px;letter-spacing:2.5px;color:var(--rose);text-transform:uppercase}.section-title{font-size:clamp(27px,4vw,38px);margin:10px 0 18px}.prose{color:#e8e4d9;font-size:14px;line-height:2}.prose p{margin:0 0 15px}.signature{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold);font-size:19px;margin-top:18px}
+.memory-heading{text-align:center;margin:68px 0 25px}.memory-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-bottom:50px}.memory-btn{border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#ffffff12,#ffffff06);color:var(--ink);padding:19px;text-align:left;cursor:pointer;transition:.25s;min-height:112px}.memory-btn:hover{transform:translateY(-4px);border-color:var(--gold);background:#d8bd8415}.memory-btn small{display:block;color:var(--gold);letter-spacing:1.7px;font-size:10px;margin-bottom:10px}.memory-btn strong{font-family:'Playfair Display',serif;font-size:18px;font-weight:500;line-height:1.35}.memory-btn span{display:block;color:var(--muted);font-size:11px;margin-top:9px}
+.video-section{text-align:center}.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#080d0c;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:22px auto 12px}.video-frame iframe{width:100%;height:100%;border:0}.video-note{color:var(--muted);font-size:12px;line-height:1.8}.video-placeholder{height:100%;display:grid;place-content:center;padding:20px;color:var(--muted);line-height:1.8}.play-symbol{font-size:40px;color:var(--gold);margin-bottom:8px}
+.verse-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.verse{padding:18px;border-left:2px solid var(--gold);background:#fff1;border-radius:0 14px 14px 0}.verse p{font-family:'Playfair Display',serif;font-size:17px;line-height:1.6;margin:0 0 10px}.verse cite{font-size:11px;color:var(--gold);font-style:normal;letter-spacing:1px}
+.footer{text-align:center;padding:40px 10px 55px;color:var(--muted);font-size:12px;line-height:2}.footer strong{display:block;font-family:'Playfair Display',serif;color:var(--gold);font-size:19px;font-weight:500}.controls{display:flex;justify-content:center;gap:10px;margin:18px 0}.control{border:1px solid var(--line);background:#fff1;color:var(--ink);border-radius:99px;padding:9px 15px;cursor:pointer;font:inherit;font-size:12px}.modal{display:none;position:fixed;inset:0;background:#050a09df;backdrop-filter:blur(12px);z-index:20;padding:20px;overflow:auto}.modal.show{display:flex;align-items:center;justify-content:center}.modal-box{width:min(720px,100%);max-height:90vh;overflow:auto;background:linear-gradient(145deg,#25352e,#171e1b);border:1px solid #c8ad7655;border-radius:23px;padding:clamp(23px,5vw,42px);position:relative;box-shadow:0 30px 90px #000b}.modal-box h2{font:500 clamp(27px,5vw,38px) 'Playfair Display',serif;color:var(--gold);padding-right:35px;margin:0 0 22px}.modal-text{font-size:14px;line-height:2;color:#eee9df;white-space:pre-line}.close{position:absolute;right:20px;top:13px;border:0;background:none;color:var(--muted);font-size:32px;cursor:pointer}.gate{position:fixed;inset:0;z-index:30;background:radial-gradient(ellipse at 50% 30%,#405b4c,#101815 65%);display:flex;align-items:center;justify-content:center;padding:20px;transition:.7s}.gate.hide{opacity:0;visibility:hidden;pointer-events:none}.gate-card{width:min(460px,100%);text-align:center;padding:35px 27px;border:1px solid #d9c18a77;border-radius:26px;background:#17231fdd;box-shadow:0 20px 80px #0009}.gate-icon{font-size:37px}.gate-card h2{font:500 30px 'Playfair Display',serif;color:var(--gold);margin:14px 0}.gate-card p{color:var(--muted);font-size:13px;line-height:1.8}.select-row{display:flex;gap:10px;margin:22px 0}.select-row select{flex:1;min-width:0;padding:13px;border:1px solid var(--line);border-radius:12px;background:#24342d;color:var(--ink);font:inherit}.unlock{width:100%;padding:14px;border:0;border-radius:99px;background:linear-gradient(120deg,#b9945d,#e4d0a0);color:#17211b;font-weight:700;cursor:pointer}.error{height:22px;color:#e7a49a;font-size:12px;margin-top:12px}.lang-en{display:none}body.en .lang-id{display:none!important}body.en .lang-en{display:block!important}body.en span.lang-en,body.en em.lang-en{display:inline!important}
+
+/* Soft motion for opening story cards */
+.modal.show .modal-box{animation:modalPop .48s cubic-bezier(.2,.8,.2,1) both}
+@keyframes modalPop{0%{opacity:0;transform:translateY(24px) scale(.94)}65%{opacity:1;transform:translateY(-3px) scale(1.01)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.modal-text.typing:after{content:"▍";display:inline-block;color:var(--gold);margin-left:2px;animation:caretBlink .75s steps(2,start) infinite}
+@keyframes caretBlink{to{visibility:hidden}}
+.step-card.open{animation:stepPop .42s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stepPop{0%{opacity:.55;transform:translateY(12px) scale(.985)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.step-content p.typing:after{content:"▍";color:var(--gold);margin-left:2px;animation:caretBlink .75s steps(2,start) infinite}
+.verse-intro{color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 16px}
+.verse-open{border:1px solid var(--line);border-radius:99px;padding:12px 19px;background:linear-gradient(120deg,#b9945d,#e4d0a0);color:#17211b;font:600 12px 'DM Sans',sans-serif;cursor:pointer;transition:transform .25s,box-shadow .25s;margin:2px 0 22px}
+.verse-open:hover{transform:translateY(-2px);box-shadow:0 9px 25px #0005}
+.verse-open:disabled{cursor:default}
+.verse-list.chat-mode{display:flex;flex-direction:column;gap:13px;max-width:690px;margin:0 auto}
+.verse-list.chat-mode .verse{display:none;max-width:92%;border:1px solid #d9c18a44;border-left:2px solid var(--gold);border-radius:5px 18px 18px 18px;background:linear-gradient(135deg,#ffffff12,#ffffff08);box-shadow:0 12px 30px #0002;opacity:0;transform:translateY(14px) scale(.98)}
+.verse-list.chat-mode .verse.from-right{align-self:flex-end;border-left:1px solid #d9c18a44;border-right:2px solid var(--green);border-radius:18px 5px 18px 18px}
+.verse-list.chat-mode .verse.show-message{display:block;animation:chatIn .55s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes chatIn{to{opacity:1;transform:translateY(0) scale(1)}}
+.verse cite{display:block;margin-top:10px}
+@media(prefers-reduced-motion:reduce){.modal.show .modal-box,.step-card.open,.verse-list.chat-mode .verse.show-message{animation:none;opacity:1;transform:none}.modal-text.typing:after,.step-content p.typing:after{animation:none}}
+@media(max-width:620px){.photo-grid,.memory-grid,.verse-list{grid-template-columns:1fr}.photo-card img,.photo-fallback{height:290px}.hero{padding-top:45px}.topline{font-size:9px}.memory-btn{min-height:95px}}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .9s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}}
+
+/* Added: terminal intro, sequential reveals, quiz and song reflections */
+#boot{position:fixed;inset:0;z-index:80;background:#080e0c;color:#b8d8b5;display:grid;place-items:center;padding:22px;font:13px/1.8 'Courier New',monospace;transition:opacity .8s,visibility .8s}
+#boot.done{opacity:0;visibility:hidden;pointer-events:none}
+.boot-inner{width:min(620px,100%);border:1px solid #54775c;border-radius:15px;padding:24px;background:#0c1712;box-shadow:0 0 45px #5b9a6430}
+.boot-top{display:flex;justify-content:space-between;color:#e7c98c;margin-bottom:18px;font-size:11px}
+.boot-line{min-height:24px}.boot-line:before{content:'>';color:#e7c98c;margin-right:9px}
+.boot-bar{height:5px;background:#1b3024;border-radius:9px;overflow:hidden;margin-top:20px}
+.boot-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#8ab78d,#e7c98c);transition:width .25s}
+.boot-cursor{display:inline-block;width:7px;height:14px;background:#b8d8b5;vertical-align:middle;animation:blink .8s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-9px) rotate(5deg)}}
+@keyframes shimmer{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+body:after{content:'✦  ·  ✧  ·  ✦';position:fixed;right:4%;top:18%;color:#e7c98c55;font-size:28px;letter-spacing:18px;pointer-events:none;z-index:0;animation:floaty 7s ease-in-out infinite}
+.unlock,.control,.memory-btn,.step-open,.quiz-option{transition:transform .25s,box-shadow .25s,border-color .25s}
+.unlock{background-size:200% 100%;animation:shimmer 5s linear infinite,softPulse 3s ease-in-out infinite}
+@keyframes softPulse{50%{box-shadow:0 0 24px #e7c98c35}}
+.quiz{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(14px);border-radius:24px;padding:clamp(22px,4vw,38px);margin:22px 0 35px;box-shadow:var(--shadow)}
+.quiz-progress{height:5px;background:#ffffff18;border-radius:9px;overflow:hidden;margin:18px 0 22px}.quiz-progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--gold));width:0;transition:width .4s}
+.quiz-q{font:500 23px 'Playfair Display',serif;line-height:1.4;margin:8px 0 18px}
+.quiz-options{display:grid;gap:10px}
+.quiz-option{border:1px solid var(--line);border-radius:13px;background:#ffffff0a;color:var(--ink);padding:14px 16px;text-align:left;cursor:pointer;font:inherit}
+.quiz-option:hover{transform:translateX(4px);border-color:var(--gold)}
+.quiz-option.selected{border-color:var(--gold);background:#e7c98c20}
+.quiz-feedback{min-height:30px;color:var(--gold);font-size:13px;line-height:1.7;margin:13px 0}
+.quiz-next,.step-open{border:1px solid #d9c18a88;border-radius:99px;padding:11px 18px;background:linear-gradient(120deg,#b9945d,#e4d0a0);color:#17211b;font-weight:700;cursor:pointer}
+.quiz-next:disabled{opacity:.35;cursor:not-allowed}
+.quiz-result{padding:18px;border:1px solid var(--line);border-radius:16px;background:#ffffff0a;line-height:1.8}
+.hidden-until-quiz{display:none!important}
+.step-stack{display:grid;gap:12px;margin-top:18px}
+.step-card{border:1px solid var(--line);border-radius:17px;background:#ffffff08;overflow:hidden}
+.step-head{display:flex;align-items:center;gap:13px;padding:16px 18px}
+.step-no{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#e7c98c20;color:var(--gold);flex:none}
+.step-head strong{font:500 18px 'Playfair Display',serif}
+.step-content{padding:0 18px 18px;color:#e8e4d9;font-size:14px;line-height:2}
+.step-content p{margin:0 0 12px}
+.step-card.locked{opacity:.55}
+.step-card.locked .step-content{display:none}
+.step-card:not(.open) .step-content{display:none}
+.step-open{margin:0 18px 17px}
+.step-card.locked .step-open{background:#ffffff12;color:var(--muted);border-color:#ffffff18}
+.step-status{font-size:11px;color:var(--muted);margin-left:auto}
+.memory-btn.locked{opacity:.4;filter:saturate(.4);cursor:not-allowed;transform:none!important}
+.memory-btn.opened{border-color:var(--gold);background:#d8bd8420}
+.song-card{border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,32px);background:linear-gradient(145deg,#ffffff12,#ffffff05);margin:24px 0}
+.song-lyrics{font:italic 16px/2 'Playfair Display',serif;color:#f4ead8;white-space:pre-line;border-left:2px solid var(--gold);padding-left:18px;margin:20px 0}
+.lyric-reflection{padding:15px 17px;margin:12px 0;background:#ffffff0a;border-radius:12px;color:var(--muted);font-size:13px;line-height:1.85}
+.lyric-reflection b{color:var(--gold);display:block;margin-bottom:5px}
+.song-player{width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#070b0a;margin:18px 0}
+.song-player iframe{width:100%;height:100%;border:0}
+.song-link{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:620px){.boot-inner{padding:18px}.step-head strong{font-size:16px}}
+
+
+/* Three complete visual moods, not only accent-colour changes. */
+body.warm{--bg:#211b20;--panel:rgba(255,238,226,.09);--line:rgba(255,198,176,.28);--ink:#fff2ec;--muted:#d9bdb5;--gold:#ffc49e;--rose:#f19cae;background:radial-gradient(ellipse at 12% 8%,#704657 0,transparent 36%),radial-gradient(ellipse at 90% 82%,#594052 0,transparent 35%),linear-gradient(145deg,#211820,#30202a 55%,#211b28)}
+body.warm .intro,body.warm .wish,body.warm .video-section,body.warm .verses{background:linear-gradient(145deg,rgba(255,205,211,.12),rgba(255,255,255,.045));border-color:#f2b5c044}
+body.warm .memory-btn{background:linear-gradient(145deg,#f5b5c022,#fff1)}
+body.midnight{--panel:rgba(210,224,255,.075);--line:rgba(170,194,255,.28);--ink:#edf2ff;--muted:#b9c5df;--gold:#b9d0ff;--rose:#c4a8ff;background:radial-gradient(ellipse at 18% 8%,#303f70 0,transparent 38%),radial-gradient(ellipse at 88% 78%,#49376c 0,transparent 34%),linear-gradient(145deg,#0d1326,#171b35 55%,#201a32)}
+body.midnight .intro,body.midnight .wish,body.midnight .video-section,body.midnight .verses{background:linear-gradient(145deg,rgba(165,190,255,.12),rgba(255,255,255,.035));border-color:#b9d0ff44}
+body.midnight .memory-btn{background:linear-gradient(145deg,#aabfff20,#fff1)}
+.celebration{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+.celebration i{position:absolute;top:-24px;width:9px;height:15px;border-radius:2px;background:var(--c);left:var(--x);animation:confettiFall var(--d) ease-in var(--delay) forwards;transform:rotate(var(--r));opacity:0}
+@keyframes confettiFall{0%{opacity:0;transform:translate3d(0,-20px,0) rotate(0)}10%{opacity:1}100%{opacity:0;transform:translate3d(var(--drift),110vh,0) rotate(760deg)}}
+
+</style>
+</head>
+<body>
+<div class="celebration" id="celebration" aria-hidden="true"></div>
+
+<div id="boot"><div class="boot-inner">
+ <div class="boot-top"><span>GR-ARCHIVE / TERMINAL</span><span>BUILD 23.12.23</span></div>
+ <div class="boot-line" id="boot1">Initializing birthday archive...</div>
+ <div class="boot-line" id="boot2"></div><div class="boot-line" id="boot3"></div>
+ <div class="boot-line" id="boot4"></div><div class="boot-line" id="boot5"></div>
+ <div class="boot-bar"><i id="bootProgress"></i></div>
+ <div style="margin-top:15px;color:#e7c98c">Preparing something meaningful<span class="boot-cursor"></span></div>
+</div></div>
+
+<div class="gate" id="gate"><div class="gate-card"><div class="gate-icon">✦</div><div class="eyebrow">A LITTLE BIRTHDAY ARCHIVE</div><h2 class="lang-id">Untuk Yol</h2><h2 class="lang-en">For Yol</h2><p class="lang-id">Ada cerita, kenangan, dan doa kecil yang kusimpan di halaman ini. Pilih tanggal dan bulan ulang tahunmu untuk membukanya.</p><p class="lang-en">A few stories, memories, and prayers have been gathered here. Select your birthday to open this little archive.</p><div class="select-row"><select id="day"><option value="">Tanggal</option></select><select id="month"><option value="">Bulan</option></select></div><button class="unlock" onclick="unlock()"><span class="lang-id">Buka halaman ini ✨</span><span class="lang-en">Open this page ✨</span></button><div class="error" id="error"></div></div></div>
+<div class="wrap">
+<header class="topline"><span>Memory archive · 2026</span><span>23 December · A New Chapter</span></header>
+<section class="hero"><div class="eyebrow">A LITTLE ARCHIVE OF GRATITUDE</div><h1 class="lang-id">Selamat ulang tahun,<br><em>Yol.</em></h1><h1 class="lang-en">Happy birthday,<br><em>Yol.</em></h1><p class="sub lang-id">Untuk Yol Natalia Simanungkalit, sebuah halaman kecil tentang persahabatan, tawa, cerita, masakan rumahan, pelayanan, dan doa baik untuk perjalananmu ke depan.</p><p class="sub lang-en">For Yol Natalia Simanungkalit, a little page about friendship, laughter, shared stories, home-cooked meals, serving together, and good wishes for the road ahead.</p><div class="date-pill">✦ 23 DECEMBER · A DAY TO CELEBRATE ✦</div></section>
+<section class="photo-grid">
+<figure class="photo-card"><span class="tag">A friend to remember</span><img src="foto-yolanda.jpeg" alt="Foto Yol" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-fallback" style="display:none">Letakkan foto Yol di folder yang sama dengan HTML ini dengan nama <b>foto-yolanda.jpeg</b>.</div><figcaption class="lang-id">Satu foto untuk merayakan seorang kawan yang sudah menjadi bagian dari banyak cerita, tawa, dan perjalanan hidup.</figcaption><figcaption class="lang-en">A photograph to celebrate someone whose presence has a special place in this story.</figcaption></figure>
+<figure class="photo-card"><span class="tag">Lampung · Our shared chapter</span><img src="foto-yolanda2.jpeg" alt="Kenangan bersama di Lampung" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="photo-fallback" style="display:none">Opsional: letakkan foto kenangan bersama di Lampung dengan nama <b>foto-yolanda2.jpeg</b>.</div><figcaption class="lang-id">Lampung menyimpan banyak cerita: pertemuan, pelayanan, obrolan, dan tentu saja suguhan masakan yang pernah kau hidangkan. Ada hal-hal sederhana yang ternyata paling lama tinggal di ingatan.</figcaption><figcaption class="lang-en">Lampung holds so many memories: meeting up, serving together, long conversations, and the meals you once prepared. Sometimes the simplest moments stay with us the longest.</figcaption></figure>
+</section>
+
+<section class="quiz" id="quizSection">
+ <div class="section-kicker">A tiny birthday challenge · 3 questions</div>
+ <h2 class="section-title lang-id">Sebelum arsip ini terbuka…</h2><h2 class="section-title lang-en">Before the archive opens…</h2>
+ <p class="prose lang-id">Tiga pertanyaan kecil tentang cerita, candaan, dan detail random yang mungkin masih kau ingat. Santai saja, Yol, ini cuma kuis persahabatan. WKWK.</p>
+ <p class="prose lang-en">Three little questions about our stories, inside jokes, and random details. No pressure, Yol, it is just a friendship quiz. HAHA.</p>
+ <div class="quiz-progress"><i id="quizProgress"></i></div>
+ <div id="quizBody"></div>
+</section>
+
+<section class="intro hidden-until-quiz" id="gratitudeSection"><div class="section-kicker">A note from a grateful friend</div><h2 class="section-title lang-id">Terima kasih sudah mau berkawan denganku.</h2><h2 class="section-title lang-en">Thank you for choosing this friendship.</h2><div class="prose lang-id">
+<p>Yol, kalau dipikir-pikir, ada banyak sekali hal yang ingin kusampaikan. Pertama-tama, terima kasih karena sudah mau berkawan denganku. Terima kasih sudah hadir di banyak momen, di obrolan yang kadang tidak jelas arahnya, di tawa yang muncul tiba-tiba, dan juga di setiap keluh kesah yang pernah kita bagi. Aku menghargai pertemanan ini, bukan hanya karena momen-momen besarnya, tetapi juga karena hal-hal kecil yang mungkin waktu itu terasa biasa saja.</p>
+<p>Aku juga tidak lupa dengan masa-masa di Lampung. Terima kasih untuk setiap pertemuan, cerita, dan tentu saja suguhan masakan yang pernah kau hidangkan. HAHAHA. Mungkin kedengarannya sederhana, tetapi makanan yang disajikan dengan tulus selalu punya tempat tersendiri dalam ingatan. Ada suasana rumah, obrolan, dan kebersamaan yang ikut tersimpan di dalamnya. Jadi, kalau suatu hari aku tiba-tiba membahas masakanmu, anggap saja itu bentuk apresiasi sekaligus bukti bahwa aku masih ingat. WKWK.</p>
+<p>Kita juga pernah berbagi momen pelayanan. Senang rasanya bisa berada dalam perjalanan yang sama, melakukan sesuatu yang lebih besar daripada sekadar agenda pribadi. Semoga setiap pengalaman pelayanan itu tetap menjadi pengingat bahwa pertemanan juga bisa bertumbuh lewat hal-hal baik yang kita kerjakan bersama. Kiranya Tuhan terus memakai hidupmu menjadi berkat, di mana pun kau berada.</p>
+<p>Sekarang keadaan memang sudah berbeda. Kau di Lampung, sementara aku di Depok. Jarak membuat kita tidak bisa sesering dulu bertemu atau berbagi suasana secara langsung. Namun, aku percaya bahwa tempat yang berbeda tidak harus membuat sebuah pertemanan kehilangan arti. Terima kasih karena meskipun hidup membawa kita ke arah masing-masing, ada cerita dan kenangan yang tetap bisa kita bawa. Semoga komunikasi dan hubungan baik ini terus terjaga.</p>
+<p>Dan sekarang, ketika pesan ini sampai kepadamu, kau sudah pulang kampung ke Sipirok. Nah, ini bagian yang tidak boleh dilewatkan. HAHAHA. Selamat datang di daerah yang menurut laporan tidak resmi dariku berada di kategori pelosok premium: sinyal susah, 3G pun mungkin sedang cuti, jalan belum sepenuhnya bersahabat, aspal masih menjadi cita-cita, dan beberapa ruas sepertinya lebih akrab dengan tanah daripada beton. Kalau nanti pesan dariku cuma centang satu, aku akan mengerti. Mungkin bukan kau yang menghilang, tetapi sinyalnya yang sedang merantau. WKWKWK. Bercanda, ya. Semoga perjalananmu aman dan kau bisa menikmati waktu bersama keluarga di kampung.</p>
+<p>Satu lagi yang tidak boleh kulupakan: urusan Leo. Aku masih merasa ini kebetulan yang terlalu menarik untuk tidak dijadikan bahan candaan. Nama bapakmu Leo, sementara orang yang sedang ingin kau dekati juga Leonardo Sirait. Bedanya tinggal marga, tetapi nama depannya sudah seperti punya benang merah sendiri. HAHAHA. Aku tidak akan memperpanjang teori ini, nanti malah jadi penelitian baru. Pokoknya, semoga urusan perasaanmu juga diberi kejelasan dan berjalan dengan baik. Kalau memang ada cerita, semoga ceritanya berakhir manis, dan jangan lupa kabari kawanmu ini.</p>
+<p>Intinya, Yol, terima kasih untuk semua yang sudah kita lewati. Terima kasih untuk setiap momen, keluh kesah, tawa, makanan, pelayanan, dan percakapan yang pernah menjadi bagian dari perjalanan kita. Aku mungkin tidak selalu pandai mengungkapkan rasa terima kasih secara langsung, tetapi aku sungguh menghargai bahwa kau pernah dan masih menjadi salah satu orang yang mewarnai cerita hidupku. Semoga kebaikan yang pernah kau berikan kepada orang lain kembali kepadamu dalam bentuk yang jauh lebih baik.</p>
+</div><div class="prose lang-en">
+<p>Yol, there are so many things I would like to say. First of all, thank you for being my friend. Thank you for being part of so many moments: the conversations that sometimes went in every direction, the laughter that came out of nowhere, and the worries and stories we shared along the way. I value this friendship not only because of the big moments, but also because of the little things that may have seemed ordinary at the time.</p>
+<p>I still remember our days in Lampung. Thank you for every meet-up, every story, and, of course, the meals you prepared and served. HAHA. It may sound simple, but food made with care always finds a special place in our memories. It carries the atmosphere of a home, conversations, and togetherness. So if I randomly bring up your cooking one day, take it as appreciation, and proof that I still remember. LOL.</p>
+<p>We also shared moments of serving together. I am grateful that we had the chance to walk in the same direction for something beyond our own daily routines. May those experiences remind us that friendship can also grow through the good things we do together. May God continue to use your life to bless others wherever you go.</p>
+<p>Things are different now. You are in Lampung, while I am in Depok. Distance means we cannot meet or share the same everyday atmosphere as often as before. Still, I believe being in different places does not make a friendship less meaningful. Thank you for remaining part of my story even as life takes us in different directions. I hope we keep this connection alive.</p>
+<p>And now, as this message reaches you, you have already gone home to Sipirok. This deserves a special mention. HAHAHA. Welcome to what I unofficially call the premium-remote zone: the signal is hard to find, even 3G might be on leave, the roads are still a challenge, and asphalt seems to be an ambitious future project. If my messages stay on one tick, I will understand. Perhaps it is not you disappearing; perhaps the signal has gone travelling. Just kidding! I hope you have a safe trip and enjoy your time with your family back home.</p>
+<p>And of course, there is the Leo situation. I still think this coincidence is too good not to tease you about. Your father's name is Leo, while the person you are interested in is Leonardo Sirait. Different surnames, same Leo connection. HAHAHA. I will not turn this into a full research project. I just hope your matters of the heart become clearer and go well. If there is a story, may it have a sweet ending, and do not forget to tell your friend about it.</p>
+<p>Above all, Yol, thank you for everything we have shared: the moments, worries, laughter, meals, service, and conversations that became part of our journey. I may not always be good at expressing gratitude directly, but I truly appreciate having you as one of the people who have coloured my life. May the kindness you have given others return to you in even better ways.</p>
+</div></section>
+<section class="wish hidden-until-quiz" id="wishSection"><div class="section-kicker">A birthday wish · A new chapter</div><h2 class="section-title lang-id">Untuk langkah-langkah baik yang menantimu.</h2><h2 class="section-title lang-en">For the good things waiting ahead.</h2><div class="prose lang-id">
+<p>Selamat ulang tahun, Yol Natalia Simanungkalit! Semoga pertambahan usiamu membawa kesehatan, ketenangan hati, sukacita, hikmat, dan banyak kesempatan baik. Semoga Tuhan menjaga setiap langkahmu, melindungi perjalananmu, serta mempertemukanmu dengan orang-orang yang tulus dan lingkungan yang mendukung. Kiranya hari-harimu dipenuhi alasan untuk bersyukur, bahkan melalui hal-hal sederhana yang sering luput kita perhatikan.</p>
+<p>Oh iya, ada satu hal yang sampai sekarang masih bikin aku geleng-geleng kepala sambil ketawa. Nama bapakmu Leo, sementara doi yang sedang kau ceritakan itu Leonardo Sirait. Ini kebetulan apa memang semesta lagi iseng mempertemukan dua nama yang mirip? HAHAHA. Aku cuma mau bilang, kalau nanti ada perkembangan, jangan lupa cerita. Aku sudah terlanjur penasaran dengan kelanjutan kisah Leo dan Leonardo ini.</p>
+<p>Di usia yang baru ini, semoga makin banyak hal baik yang datang menghampirimu. Tetap jadi Yol yang hangat, lucu, dan punya cerita random yang kadang bisa bikin orang ikut ketawa. Jangan lupa istirahat, menikmati makanan enak, dan memberi waktu untuk diri sendiri. Semoga Tuhan selalu menjaga langkahmu dan memberi kejutan baik yang bahkan belum sempat kau rencanakan.</p>
+<p>Oh iya, karena hari ini tanggal 23 Desember, ada satu intermezzo dari gereja kebanggaanku: di HKBP, hari ini adalah Natal Keluarga. Jadi, selamat merayakan Natal Keluarga di kampung, Yol! Ikut berbahagia membayangkan kau bisa merayakannya bersama keluarga di Sipirok. Kiranya damai dan sukacita Natal memenuhi rumah, menguatkan keluarga, dan menjadi pengingat akan kasih Tuhan. Salam hangat dari kawanmu yang sedang berada jauh di Depok. HAHAHA.</p>
+<p>Semoga rezekimu dilancarkan, segala urusan dimudahkan, kesehatanmu dijaga, dan cita-cita baikmu menemukan jalannya. Semoga kau tetap menjadi pribadi yang hangat, kuat, rendah hati, dan membawa sukacita bagi orang-orang di sekitarmu. Jangan kehilangan semangat untuk bermimpi dan jangan lupa menikmati hal-hal kecil di sepanjang perjalanan.</p>
+<p>Terakhir, semoga suatu hari nanti kita bisa bertemu lagi di Lampung atau di tempat lain. Aku masih berutang banyak cerita, dan mungkin masih berharap bisa menikmati masakanmu lagi. HAHAHA. Sampai saat itu tiba, jaga diri baik-baik, nikmati waktu bersama keluarga, dan jangan terlalu lama menghilang di balik sinyal Sipirok yang legendaris itu.</p>
+<p>Selamat ulang tahun, Yol. Terima kasih sudah mau berkawan denganku. Tuhan memberkati setiap langkahmu, hari ini, esok, dan seterusnya.</p>
+</div><div class="prose lang-en">
+<p>Happy birthday, Yol Natalia Simanungkalit! May this new year bring you good health, peace of mind, joy, wisdom, and many meaningful opportunities. May God guide your steps, protect your journeys, and surround you with sincere people and a supportive environment. May you find reasons to be grateful, even in the little things we sometimes overlook.</p>
+<p>There is one thing that still makes me laugh. Your father is named Leo, while the person you have been telling me about is Leonardo Sirait. Is this just a funny coincidence, or is the universe playing along with our jokes? HAHA. Whatever happens, I hope the story brings you happiness. And if there is any update, do not forget to tell me. I am already curious about the next chapter of Leo and Leonardo.</p>
+<p>May this new age bring you more beautiful surprises. Keep being the warm, funny Yol who always has a story to tell. Remember to rest, enjoy good food, and make time for yourself. May God guide your steps and bring you blessings you have not even thought to ask for.</p>
+<p>Since today is December 23, here is a little intermezzo from my beloved church: in HKBP, today is Family Christmas. So, Merry Family Christmas in your hometown, Yol! I am happy knowing you can celebrate with your family in Sipirok. May the peace and joy of Christmas fill your home, strengthen your family, and remind you of God's love. Warm greetings from your friend, currently far away in Depok. HAHA.</p>
+<p>May your livelihood be blessed, your plans become easier, and your health be protected. May you remain warm, strong, humble, and a source of joy to the people around you. Keep dreaming, and do not forget to enjoy the little things along the way.</p>
+<p>Lastly, I hope we get to meet again someday, in Lampung or somewhere else. I still have plenty of stories to catch you up on, and perhaps I am still hoping to enjoy your cooking again. HAHA. Until then, take good care, enjoy your time with your family, and try not to disappear for too long behind Sipirok's legendary signal.</p>
+<p>Happy birthday, Yol. Thank you for being my friend. May God's goodness accompany you today, tomorrow, and in every chapter ahead.</p>
+</div><div class="signature">With gratitude & warm wishes,<br>Glendito Rayadi S., S.T.<br><span style="font:italic 13px DM Sans;color:var(--muted)"> (S.H. nya gak tau kapan)</span></div></section>
+<div class="memory-heading hidden-until-quiz" id="memoryHeading"><div class="eyebrow">THE LITTLE THINGS WE KEEP</div><h2 class="section-title lang-id">Buka satu per satu kenangannya.</h2><h2 class="section-title lang-en">A few memories, one by one.</h2><p class="sub lang-id">Klik kartu-kartu di bawah ini. Ada beberapa cerita yang ingin kusimpan di sini.</p><p class="sub lang-en">Open the cards below. There are a few stories I wanted to keep here.</p></div>
+<section class="memory-grid hidden-until-quiz" id="memoryGrid"></section>
+
+<section class="song-card hidden-until-quiz" id="songSection">
+ <div class="section-kicker">A song to sit with · Birthday reflection</div>
+ <h2 class="section-title lang-id">Satu lagu untuk menemani usia yang baru.</h2>
+ <h2 class="section-title lang-en">A song for the year ahead.</h2>
+ <button class="step-open" id="songReveal" onclick="toggleSong()">Buka kartu lagu & renungan ♫</button>
+ <div id="songContent" style="display:none">
+ <p class="prose lang-id">Aku pernah menyarankan lagu ini untukmu. Kali ini, kusimpan di sini supaya kau bisa mendengarkannya sambil membaca renungan kecil dari setiap bagian liriknya.</p>
+ <p class="prose lang-en">I once recommended this song to you. This time, I have saved it here so you can listen while reading a little reflection on each part.</p>
+ <div class="song-player"><iframe src="https://www.youtube.com/embed/29jd_ji_fww?rel=0&playsinline=1" title="Bapa Engkau Mengenalku" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="origin" allowfullscreen></iframe></div>
+ <p class="video-note"><a class="song-link" href="https://www.youtube.com/watch?v=29jd_ji_fww&list=RD29jd_ji_fww&start_radio=1" target="_blank" rel="noopener">Buka lagu di YouTube ↗</a></p>
+ <h3 class="section-title" style="font-size:23px">Lirik & renungan kecil</h3>
+ <div class="song-lyrics">Bapa Engkau mengenalku
+Lebih dari siapapun
+Engkau tahu ceritaku
+Dan isi hatiku</div>
+ <div class="lyric-reflection"><b>Renungan 1 · Dikenal sepenuhnya</b>Tidak ada bagian hidupmu yang tersembunyi dari Tuhan. Bahkan sebelum kau mampu menjelaskan isi hati sendiri, Dia sudah mengenal setiap cerita, kegelisahan, dan harapanmu. Kiranya di usia 23 ini kau tidak merasa harus selalu terlihat kuat atau baik-baik saja di hadapan-Nya.</div>
+ <div class="song-lyrics">‘Tak peduli masa lalu
+Engkau tetap memilihku
+Ubahkanku, sempurnakan
+Jadi karya yang indah</div>
+ <div class="lyric-reflection"><b>Renungan 2 · Masa lalu bukan akhir cerita</b>Kesalahan, kegagalan, dan musim yang berat tidak harus menjadi definisi hidupmu. Kasih Tuhan memberi ruang untuk bertumbuh dan dibentuk. Proses itu mungkin tidak instan, tetapi hidupmu tetap berharga dan sedang dikerjakan dengan penuh kasih.</div>
+ <div class="song-lyrics">Kini aku percaya
+Tiada yang mustahil bagi-Mu
+Kuasa-Mu, kuatkanku
+Dasar kuberharap</div>
+ <div class="lyric-reflection"><b>Renungan 3 · Harapan yang memberi kekuatan</b>Berharap bukan berarti semua hal akan berjalan persis seperti rencana kita. Kadang kekuatan justru diberikan untuk menjalani hari ini, satu langkah demi satu langkah. Bawalah cita-cita, pekerjaan, dan masa depanmu dalam doa, seraya percaya bahwa Tuhan sanggup menguatkanmu.</div>
+ <div class="song-lyrics">Kini aku berserah
+Pada rancangan-Mu bagiku
+Kuikuti panggilan-Mu
+‘Kukan setia
+Sampai akhir hidupku</div>
+ <div class="lyric-reflection"><b>Renungan 4 · Menjalani proses dengan setia</b>Berserah bukan berarti berhenti berusaha. Kita tetap belajar, bekerja, mencoba kesempatan baru, dan membuat keputusan dengan bijaksana. Namun, kita juga belajar menyerahkan hasil akhirnya kepada Tuhan. Semoga di setiap musim, ketika pintu terbuka maupun ketika harus menunggu, kau tetap menemukan alasan untuk setia melangkah.</div>
+ <p class="prose lang-id" style="margin-top:18px">Doaku sederhana: semoga lagu ini mengingatkanmu bahwa kau dikenal, dikasihi, dan tidak berjalan sendirian. Selamat bertumbuh, Yol.</p>
+ <p class="prose lang-en" style="margin-top:18px">My simple prayer is that this song reminds you that you are known, loved, and never walking alone. Keep growing, Yol.</p>
+</section>
+
+<section class="video-section hidden-until-quiz" id="videoSection"><div class="section-kicker">A little birthday performance</div><h2 class="section-title lang-id">Ada satu video untukmu. HAHAHA.</h2><h2 class="section-title lang-en">A little video, just for you.</h2><p class="prose lang-id">Bagian ini kusisihkan untuk video cover ulang tahun dariku. Semoga suka HAHAHAHAAH.</p><p class="prose lang-en">I saved this space for a birthday-song cover from me. Hope u like it, HAHAHAHAA.</p><div class="video-frame" id="videoFrame"><div class="video-placeholder"><div class="play-symbol">▷</div><b>Video birthday surprise</b><span>Ruang ini menunggu video cover ulang tahun dariku. Tautannya bisa ditambahkan nanti.</span></div></div><div class="video-note lang-id">Ada sedikit kejutan video untukmu. Semoga bisa ikut menambah warna di hari ulang tahunmu. <b>Chúc mừng sinh nhật</b>, selamat ulang tahun dalam bahasa Vietnam.</div><div class="video-note lang-en">A little video surprise for your birthday. I hope it adds a little joy to your day. <b>Chúc mừng sinh nhật</b> means Happy Birthday in Vietnamese. </div></section>
+<section class="verses hidden-until-quiz" id="versesSection"><div class="section-kicker">Words to carry along</div><h2 class="section-title lang-id">Firman dan doa untuk usia yang baru.</h2><h2 class="section-title lang-en">Scripture for a new year of life.</h2><p class="verse-intro lang-id">Ada empat pesan kecil dari Firman Tuhan. Buka satu per satu, seperti membaca pesan yang dikirim khusus untuk menguatkan langkahmu.</p><p class="verse-intro lang-en">Four little messages from Scripture, revealed one by one as reminders for the road ahead.</p><button class="verse-open" id="verseOpen" onclick="revealVerses()"><span class="lang-id">Buka pesan-pesan ini ✨</span><span class="lang-en">Open these messages ✨</span></button><div class="verse-list chat-mode" id="verseList"><div class="verse"><p>“Serahkanlah perbuatanmu kepada TUHAN, maka terlaksanalah segala rencanamu.”</p><cite>AMSAL 16:3</cite></div><div class="verse from-right"><p>“Segala perkara dapat kutanggung di dalam Dia yang memberi kekuatan kepadaku.”</p><cite>FILIPI 4:13</cite></div><div class="verse"><p>“TUHAN akan menuntun engkau senantiasa dan akan memuaskan hatimu di tanah yang kering.”</p><cite>YESAYA 58:11</cite></div><div class="verse from-right"><p>“Ia membuat segala sesuatu indah pada waktunya.”</p><cite>PENGKHOTBAH 3:11</cite></div></div><p class="prose lang-id" style="margin-top:20px">Kiranya firman Tuhan menjadi pengingat bahwa perjalanan hidup tidak harus selalu cepat dan mudah. Ada waktu untuk menunggu, waktu untuk bertumbuh, dan waktu untuk menuai. Semoga kau diberi hikmat untuk mengenali setiap musimnya.</p><p class="prose lang-en" style="margin-top:20px">May God's Word remind you that life does not always have to move quickly or easily. There is a time to wait, a time to grow, and a time to harvest. May you be given wisdom to recognise each season.</p></section>
+<footer class="footer"><strong>For Yol, with gratitude.</strong><span class="lang-id">Dibuat dengan cerita, doa, dan sedikit begadang untuk seseorang yang pernah menyediakan waktu untuk mendengar.</span><span class="lang-en">Made with stories, prayers, and a little late-night coding for someone who once made time to listen.</span><div class="controls"><button class="control" onclick="toggleTheme()">✦ Ganti suasana</button><button class="control" onclick="toggleLang()" id="langBtn">🇬🇧 English</button></div><small>Birthday archive · 23 December 2026</small></footer>
+</div>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><h2 id="modalTitle"></h2><div class="modal-text" id="modalText"></div></div></div>
+<script>
+// PASSWORD: 23 December. The gate checks day and month.
+const daySelect=document.getElementById('day'),monthSelect=document.getElementById('month');
+for(let d=1;d<=31;d++){let o=document.createElement('option');o.value=d;o.textContent=d;daySelect.appendChild(o)}
+const months=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];months.forEach((m,i)=>{let o=document.createElement('option');o.value=i+1;o.textContent=m;monthSelect.appendChild(o)});
+function unlock(){if(daySelect.value==='23'&&monthSelect.value==='12'){document.getElementById('gate').classList.add('hide');birthdayBurst();if(window.confetti)confetti({particleCount:100,spread:75,origin:{y:.65}})}else document.getElementById('error').textContent=document.body.classList.contains('en')?'Not quite. Try again :)':'Belum tepat, Yol. Coba ingat tanggal ulang tahunmu :)'}
+const memories=[
+{n:'01 · THE FRIENDSHIP',title:'Terima Kasih Sudah Berkawan',id:'Yol, terima kasih sudah mau berkawan denganku. Ada banyak orang yang kita temui sepanjang hidup, tetapi tidak semuanya menjadi bagian dari cerita yang ingin kita simpan. Aku bersyukur karena kita pernah berbagi ruang, waktu, tawa, dan percakapan. Semoga pertemanan ini tetap punya tempat, sekalipun hari-hari membawa kita ke kota dan kesibukan yang berbeda.',en:'Yol, thank you for choosing to be my friend. We meet many people throughout life, but not everyone becomes part of the story we want to keep. I am grateful that we have shared time, laughter, conversations, and memories. May this friendship keep its place even as life takes us to different cities and routines.'},
+{n:'02 · LAMPUNG DAYS',title:'Cerita dan Suguhan dari Lampung',id:'Ada banyak hal yang mengingatkanku pada masa-masa di Lampung. Salah satunya tentu saja setiap kali kau menghidangkan masakan. Terima kasih untuk makanan, suasana, dan keramahan yang pernah kau bagikan. Kadang yang membuat sebuah momen berkesan bukan tempat yang mewah, melainkan orang-orang yang membuat kita merasa diterima. Dan ya, masakanmu masuk daftar kenangan penting. HAHAHA.',en:'So many things remind me of our days in Lampung, especially the meals you prepared and served. Thank you for the food, the atmosphere, and the kindness you shared. Sometimes what makes a moment memorable is not a fancy place, but the people who make us feel welcome. And yes, your cooking is definitely on the important-memory list. HAHA.'},
+{n:'03 · SERVING TOGETHER',title:'Sempat Berjalan dalam Pelayanan',id:'Aku bersyukur kita pernah punya kesempatan untuk sepelayanan. Ada sukacita tersendiri ketika bisa melakukan sesuatu bersama untuk Tuhan dan sesama. Semoga pengalaman itu tidak berhenti sebagai kenangan kegiatan semata, tetapi terus mengingatkan kita untuk hidup dengan hati yang mau melayani, menguatkan, dan menjadi berkat bagi orang lain.',en:'I am grateful that we had the opportunity to serve together. There is a special joy in doing something for God and for others side by side. May that experience remain more than a memory of an event; may it remind us to live with a willing heart, encourage others, and be a blessing.'},
+{n:'04 · THE CONVERSATIONS',title:'Keluh Kesah dan Cerita Panjang',id:'Terima kasih untuk setiap obrolan dan keluh kesah yang pernah kita bagi. Ada cerita yang serius, ada yang receh, ada yang mungkin berulang, dan ada juga yang baru terasa lucu setelah semuanya lewat. Aku senang kita pernah punya ruang untuk saling mendengar. Semoga kita selalu punya kesempatan untuk bertukar kabar, tanpa harus menunggu ada masalah atau alasan besar untuk memulai percakapan.',en:'Thank you for every conversation and every worry we have shared. Some stories were serious, some were silly, some may have been repeated, and some only became funny after time had passed. I am glad we had room to listen to each other. I hope we keep finding reasons to catch up, without waiting for a problem or a big occasion.'},
+{n:'05 · DIFFERENT CITIES',title:'Lampung dan Depok',id:'Sekarang kau di Lampung dan aku di Depok. Tidak lagi berada di tempat yang sama memang mengubah cara kita bertemu, tetapi semoga tidak mengubah rasa saling menghargai. Jarak mungkin membuat pertemuan harus direncanakan lebih matang, tetapi cerita tidak harus berhenti. Semoga nanti ada kesempatan untuk duduk bersama lagi, memperbarui kabar, dan tertawa seperti biasa.',en:'You are now in Lampung, and I am in Depok. Being in different places changes how often we can meet, but I hope it never changes the appreciation we have for each other. Distance may mean planning ahead, but it does not have to end the stories. I hope we get to sit together again, catch up, and laugh like we always do.'},
+{n:'06 · SIPIROK SIGNAL',title:'Sipirok: Sinyal dalam Pencarian',id:'Satu kartu khusus untuk lokasi kepulanganmu kali ini: Sipirok. Menurut candaan dariku, sinyal di sana harus dicari seperti harta karun. 4G entah di mana, 3G mungkin sudah lama pamit, dan jalan tanah seolah menjadi bagian dari paket wisata. HAHAHA. Semoga kenyataannya tidak separah ledekanku. Yang penting perjalananmu aman, keluarga sehat, dan kau menikmati waktu di kampung. Kalau susah membalas pesan, nanti kita salahkan operator saja.',en:'A special card for your hometown visit: Sipirok. According to my very unofficial report, the signal there must be searched for like buried treasure. 4G is nowhere to be found, 3G may have said goodbye ages ago, and dirt roads are apparently part of the travel package. HAHA. I hope reality is not quite as dramatic as my teasing. Most importantly, travel safely, enjoy time with your family, and blame the network if replies take a while.'},
+{n:'07 · THE LEO CONNECTION',title:'Leo, Leonardo, dan Kesamaan Nama',id:'Ini harus masuk arsip. Nama bapakmu Leo, sementara nama orang yang sedang ingin kau dekati adalah Leonardo Sirait. Nama depan sama, marga berbeda. Kebetulan macam apa ini? HAHAHA. Aku tidak tahu apakah ini pertanda, kebetulan semata, atau bahan candaan yang akan terus dipakai. Apa pun itu, semoga urusan ini membawa kabar baik. Dan kalau nanti ada perkembangan, ingat: arsip ini sudah mencatat sejarah awalnya.',en:'This absolutely belongs in the archive. Your father is named Leo, while the person you are interested in is Leonardo Sirait. Same first name, different surname. What kind of coincidence is this? HAHA. I do not know if it is a sign, a coincidence, or simply a joke we will keep using. Either way, I hope it brings good news. And if anything develops, remember: this archive has documented the beginning.'},
+{n:'08 · THE LEO THEORY',title:'Leo dan Leonardo, Kok Bisa?',id:'Aku masih ingin tahu bagaimana ceritanya nama bapakmu Leo dan nama doi Leonardo Sirait bisa sama-sama masuk ke obrolan kita. Nama depan yang mirip begini rasanya terlalu lucu kalau cuma dianggap kebetulan biasa. HAHAHA. Semoga kisahnya berakhir manis, Yol. Tapi apa pun hasilnya, jangan lupa kabari aku, karena aku sudah ikut jadi penonton dari episode awal.',en:'I still wonder how your father being named Leo and your crush being Leonardo Sirait both became part of our conversations. That similar first name is too funny to dismiss as an ordinary coincidence. HAHA. I hope the story has a sweet ending, Yol. Whatever happens, keep me updated because I have been watching since the first episode.'},
+{n:'09 · FAMILY CHRISTMAS',title:'Natal Keluarga di Kampung',id:'Tanggal 23 Desember punya suasana tersendiri karena di HKBP, gereja kebanggaanku, hari ini adalah Natal Keluarga. Jadi, selamat merayakan Natal Keluarga di Sipirok! Semoga sukacita Natal memenuhi rumah, menghadirkan damai, dan menguatkan hubungan keluarga. Kiranya momen berkumpul ini menjadi berkat dan kenangan indah yang bisa kau bawa pulang setelah liburan selesai.',en:'December 23 has a special feeling because in HKBP, my beloved church, today is Family Christmas. So, Merry Family Christmas in Sipirok! May Christmas joy fill your home, bring peace, and strengthen your family bonds. May this gathering become a blessing and a beautiful memory to carry with you after the holiday.'},
+{n:'10 · A WISH FOR YOU',title:'Semoga Banyak Cerita Baik',id:'Semoga usia yang baru ini dipenuhi tawa, kesehatan, kesempatan baik, dan orang-orang yang tulus. Semoga kau tetap punya keberanian untuk mencoba hal baru, ketenangan saat menghadapi hal sulit, dan waktu untuk menikmati hal-hal sederhana. Jangan lupa bahagia, Yol. Dan jangan lupa juga, ada kawan di Depok yang selalu siap mendengar cerita terbarumu. HAHAHA.',en:'May this new age be filled with laughter, good health, meaningful opportunities, and sincere people. May you have the courage to try new things, peace through difficult moments, and time to enjoy the simple things. Do not forget to be happy, Yol. And remember, you have a friend in Depok who is always ready to hear your latest stories. HAHA.'}
+];
+
+// Three-question birthday quiz: chemistry x2 + shared memory x1.
+const quizItems=[
+ {topic:'OUR STORY · 01',q:'Di kota mana kita pernah berbagi banyak cerita, termasuk suguhan masakan yang masih kuingat?',opts:['A. Depok','B. Lampung','C. Sipirok'],a:1,why:'Jawabannya Lampung. Tempat yang menyimpan banyak cerita, pertemuan, pelayanan, dan tentu saja masakan yang pernah kau hidangkan. HAHAHA.'},
+ {topic:'INSIDE JOKE · 02',q:'Apa kesamaan nama yang jadi bahan candaan kita belakangan ini?',opts:['A. Nama Leo','B. Nama Natal','C. Nama Glendito'],a:0,why:'Betul, Leo! Nama bapakmu Leo, sementara orang yang sedang ingin kau dekati bernama Leonardo Sirait. Kebetulan yang terlalu sayang kalau tidak dijadikan bahan ledekan.'},
+ {topic:'A LITTLE DETAIL · 03',q:'Siapa nama bapakmu yang jadi awal mula candaan Leo dan Leonardo ini?',opts:['A. Leonard','B. Leo','C. Leonardo'],a:1,why:'Leo! Nama yang ternyata punya kemiripan dengan Leonardo Sirait. Kebetulan yang sukses jadi bahan candaan kita. HAHAHA.'}
+];
+let quizIndex=0,quizScore=0,quizChoice=-1;
+const quizBody=document.getElementById('quizBody');
+function renderQuiz(){
+ const q=quizItems[quizIndex],en=document.body.classList.contains('en');
+ document.getElementById('quizProgress').style.width=(quizIndex/3*100)+'%';
+ quizBody.innerHTML=`<div class="section-kicker">${q.topic} · QUESTION ${quizIndex+1}/3</div><div class="quiz-q">${q.q}</div><div class="quiz-options">${q.opts.map((o,i)=>`<button class="quiz-option" onclick="chooseQuiz(${i})">${o}</button>`).join('')}</div><div class="quiz-feedback" id="quizFeedback"></div><button class="quiz-next" id="quizNext" disabled onclick="submitQuiz()">${quizIndex===2?(en?'Finish quiz':'Selesaikan kuis'):(en?'Check answer':'Periksa jawaban')}</button>`;
+ quizChoice=-1;
+}
+function chooseQuiz(i){quizChoice=i;document.querySelectorAll('.quiz-option').forEach((b,n)=>b.classList.toggle('selected',n===i));document.getElementById('quizNext').disabled=false}
+function submitQuiz(){
+ const q=quizItems[quizIndex],correct=quizChoice===q.a;
+ if(correct)quizScore++;
+ document.querySelectorAll('.quiz-option').forEach((b,i)=>{b.disabled=true;if(i===q.a)b.style.borderColor='#a8bba5';if(i===quizChoice&&!correct)b.style.borderColor='#d99b91'});
+ const fb=document.getElementById('quizFeedback');
+ fb.textContent=(correct?'✓ Betul! ':'Belum tepat, tetapi tidak apa-apa. ')+q.why;
+ const btn=document.getElementById('quizNext');btn.disabled=false;btn.textContent=quizIndex===2?'Buka arsip kenangan ✨':'Lanjut ke pertanyaan berikutnya →';btn.onclick=()=>{
+  quizIndex++;
+  if(quizIndex<3)renderQuiz();else finishQuiz();
+ };
+}
+function finishQuiz(){
+ document.getElementById('quizProgress').style.width='100%';
+ quizBody.innerHTML=`<div class="quiz-result"><div class="section-kicker">QUIZ COMPLETED</div><h3 class="section-title" style="font-size:27px">Kuis selesai, Yol!</h3><p>Kau mendapat <b>${quizScore} dari 3</b> jawaban benar. Tenang, tidak ada nilai dan tidak ada remedial. HAHAHA.</p><p>Yang paling penting, kau berhasil sampai ke bagian ini, Yol. Sekarang, arsip kecilnya terbuka, tetapi beberapa cerita tetap harus dibuka satu per satu.</p><button class="quiz-next" onclick="revealArchive()">Mulai buka arsip ✦</button></div>`;
+}
+function revealArchive(){
+ document.querySelectorAll('.hidden-until-quiz').forEach(el=>el.classList.remove('hidden-until-quiz'));
+ document.getElementById('quizSection').style.display='none';
+ document.getElementById('gratitudeSection').scrollIntoView({behavior:'smooth',block:'start'});
+ setupSequentialText('gratitudeSection','wishSection');
+ setupMemoryLocks();
+}
+function setupSequentialText(firstId,secondId){
+ const ids=[firstId,secondId];
+ ids.forEach((id,groupIndex)=>{
+  const section=document.getElementById(id);
+  const proseId=section.querySelector('.prose.lang-id'),proseEn=section.querySelector('.prose.lang-en');
+  const idParas=[...proseId.querySelectorAll('p')].map(p=>p.innerHTML);
+  const enParas=[...proseEn.querySelectorAll('p')].map(p=>p.innerHTML);
+  const count=Math.max(idParas.length,enParas.length);
+  const titles=groupIndex===0?
+   ['Awal pertemanan kita','Kenangan di Lampung','Pelayanan bersama','Cerita dan keluh kesah','Jarak yang sekarang berbeda','Sipirok dan sinyal legendaris','Leo dan Leonardo']:
+   ['Selamat datang di usia yang baru','Leo dan Leonardo','Hal-hal baik yang menantimu','Natal Keluarga di Sipirok','Doa untuk perjalananmu','Sampai bertemu lagi'];
+  proseId.style.display='none';proseEn.style.display='none';
+  const stack=document.createElement('div');stack.className='step-stack';
+  stack.dataset.group=groupIndex;
+  for(let i=0;i<count;i++){
+   const card=document.createElement('article');card.className='step-card'+(i===0&&groupIndex===0?'':' locked');
+   card.innerHTML=`<div class="step-head"><span class="step-no">${String(i+1).padStart(2,'0')}</span><strong>${titles[i]||'Satu cerita lagi'}</strong><span class="step-status">${i===0&&groupIndex===0?'Siap dibuka':'Terkunci'}</span></div><div class="step-content"><p class="lang-id">${idParas[i]||''}</p><p class="lang-en">${enParas[i]||''}</p></div><button class="step-open" ${i===0&&groupIndex===0?'':'disabled'} onclick="openStep(this)">${i===0&&groupIndex===0?'Buka bagian ini ↗':'Selesaikan bagian sebelumnya'}</button>`;
+   stack.appendChild(card);
+  }
+  section.appendChild(stack);
+ });
+}
+let activeTypingTimers=[];
+function typeIntoElement(el,message,speed=17){
+ if(!el)return;
+ el.textContent='';el.classList.add('typing');
+ if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=message;el.classList.remove('typing');return}
+ let pos=0;const timer=setInterval(()=>{pos++;el.textContent=message.slice(0,pos);if(pos>=message.length){clearInterval(timer);el.classList.remove('typing');activeTypingTimers=activeTypingTimers.filter(t=>t!==timer)}},speed);
+ activeTypingTimers.push(timer);
+}
+function clearTypingTimers(){activeTypingTimers.forEach(clearInterval);activeTypingTimers=[]}
+function openStep(btn){
+ const card=btn.closest('.step-card'),stack=card.parentElement;
+ if(card.classList.contains('locked')||card.classList.contains('open'))return;
+ card.classList.add('open');btn.textContent='Bagian terbuka ✓';btn.disabled=true;
+ card.querySelector('.step-status').textContent='Sedang dibuka...';
+ const activeLang=document.body.classList.contains('en')?'.lang-en':'.lang-id';
+ const paragraph=card.querySelector('.step-content '+activeLang);
+ const fullText=paragraph?paragraph.textContent:'';
+ typeIntoElement(paragraph,fullText,15);
+ setTimeout(()=>{card.querySelector('.step-status').textContent='Sudah dibuka'},Math.min(fullText.length*15,3500));
+ const cards=[...stack.children],idx=cards.indexOf(card),next=cards[idx+1];
+ if(next){next.classList.remove('locked');next.querySelector('.step-status').textContent='Siap dibuka';next.querySelector('.step-open').disabled=false;next.querySelector('.step-open').textContent='Buka bagian berikutnya ↗'}
+ else if(stack.dataset.group==='0'){
+  const wish=document.querySelector('#wishSection .step-stack');
+  if(wish){const first=wish.children[0];first.classList.remove('locked');first.querySelector('.step-status').textContent='Siap dibuka';first.querySelector('.step-open').disabled=false;first.querySelector('.step-open').textContent='Buka birthday wish ↗'}
+ }
+ else if(stack.dataset.group==='1'){
+  const firstMemory=grid.children[0];
+  if(firstMemory){firstMemory.disabled=false;firstMemory.classList.remove('locked');firstMemory.querySelector('span').textContent='Sekarang bisa dibuka ↗'}
+  const heading=document.getElementById('memoryHeading');heading.scrollIntoView({behavior:'smooth',block:'start'});
+ }
+}
+const grid=document.getElementById('memoryGrid');
+memories.forEach((m,i)=>{
+ let b=document.createElement('button');b.className='memory-btn'+(i===0?'':' locked');b.disabled=i!==0;
+ b.innerHTML=`<small>${m.n}</small><strong>${m.title}</strong><span>${i===0?'Buka kenangan pertama ↗':'Terkunci · buka secara berurutan'}</span>`;
+ b.onclick=()=>openMemory(i,b);grid.appendChild(b);
+});
+function setupMemoryLocks(){}
+function toggleSong(){
+ const content=document.getElementById('songContent'),btn=document.getElementById('songReveal');
+ const open=content.style.display!=='block';content.style.display=open?'block':'none';
+ btn.textContent=open?'Tutup kartu lagu ↑':'Buka kartu lagu & renungan ♫';
+ if(open)content.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+let modalTypingTimer=null;
+function openMemory(i,button){
+ if(button.disabled)return;
+ let m=memories[i],en=document.body.classList.contains('en');
+ const title=document.getElementById('modalTitle'),text=document.getElementById('modalText');
+ if(modalTypingTimer){clearInterval(modalTypingTimer);modalTypingTimer=null}
+ title.textContent=m.title;text.textContent='';text.classList.add('typing');
+ document.getElementById('modal').classList.add('show');
+ const message=en?m.en:m.id;
+ if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){text.textContent=message;text.classList.remove('typing')}
+ else{let pos=0;modalTypingTimer=setInterval(()=>{pos++;text.textContent=message.slice(0,pos);if(pos>=message.length){clearInterval(modalTypingTimer);modalTypingTimer=null;text.classList.remove('typing')}},17)}
+ button.classList.add('opened');button.disabled=true;button.querySelector('span').textContent='Sudah dibuka ✓';
+ const next=grid.children[i+1];if(next){next.disabled=false;next.classList.remove('locked');next.querySelector('span').textContent='Sekarang bisa dibuka ↗'}
+}
+function closeModal(){document.getElementById('modal').classList.remove('show');if(modalTypingTimer){clearInterval(modalTypingTimer);modalTypingTimer=null}document.getElementById('modalText').classList.remove('typing')}
+function revealVerses(){
+ const verses=[...document.querySelectorAll('#verseList .verse')],button=document.getElementById('verseOpen');
+ if(button.disabled)return;
+ button.disabled=true;button.style.opacity='.65';
+ verses.forEach((verse,index)=>setTimeout(()=>verse.classList.add('show-message'),index*1100));
+ setTimeout(()=>{button.textContent=document.body.classList.contains('en')?'Messages opened ✓':'Semua pesan sudah terbuka ✓'},verses.length*1100+350);
+}
+function toggleLang(){document.body.classList.toggle('en');document.getElementById('langBtn').textContent=document.body.classList.contains('en')?'🇮🇩 Bahasa Indonesia':'🇬🇧 English'}
+function toggleTheme(){const b=document.body;const moods=['','warm','midnight'];const current=b.classList.contains('midnight')?2:(b.classList.contains('warm')?1:0);const nextIndex=(current+1)%moods.length;b.classList.remove('warm','midnight');if(moods[nextIndex])b.classList.add(moods[nextIndex]);const labels=['✦ Ganti suasana','🌷 Suasana lavender','🌙 Suasana midnight'];document.querySelector('.controls .control').textContent=labels[nextIndex];}
+function birthdayBurst(){const layer=document.getElementById('celebration');layer.innerHTML='';const colors=['#f2cf8d','#f29fb0','#b9d0ff','#a8c9a8','#ffffff'];for(let i=0;i<95;i++){const bit=document.createElement('i');bit.style.setProperty('--x',Math.random()*100+'%');bit.style.setProperty('--c',colors[i%colors.length]);bit.style.setProperty('--d',(2.7+Math.random()*2.8)+'s');bit.style.setProperty('--delay',(Math.random()*.75)+'s');bit.style.setProperty('--drift',((Math.random()-.5)*260)+'px');bit.style.setProperty('--r',(Math.random()*180)+'deg');layer.appendChild(bit)}setTimeout(()=>layer.innerHTML='',6500)}
+// VIDEO SETUP: paste the Google Drive FILE ID below. Example URL: https://drive.google.com/file/d/FILE_ID/preview
+const VIDEO_DRIVE_ID='1eLeVsRgp_rqoakf2IYPsjB_teo9__QZi';
+if(VIDEO_DRIVE_ID.trim()){document.getElementById('videoFrame').innerHTML=`<iframe src="https://drive.google.com/file/d/1eLeVsRgp_rqoakf2IYPsjB_teo9__QZi/preview" allow="autoplay; fullscreen" allowfullscreen title="Birthday video for Yol"></iframe>`}
+
+// Terminal-style preloader, then birthday gate.
+(function(){
+ const lines=['Loading memory modules [OK]','Checking the date of celebration [OK]','Gathering stories & little prayers [OK]','Preparing the birthday gate [READY]'];
+ const ids=['boot2','boot3','boot4','boot5'];let n=0;
+ const tick=()=>{if(n<lines.length){document.getElementById(ids[n]).textContent='> '+lines[n];document.getElementById('bootProgress').style.width=((n+1)/lines.length*100)+'%';n++;setTimeout(tick,420)}else setTimeout(()=>document.getElementById('boot').classList.add('done'),650)};
+ setTimeout(tick,450);
+})();
+renderQuiz();
+
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body></html>
