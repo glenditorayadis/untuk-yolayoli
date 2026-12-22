@@ -6,7 +6,6 @@ const APP_SHELL = [
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './icons/apple-touch-icon.png',
   './foto-yolanda.jpeg',
   './foto-yolanda2.jpeg'
 ];
